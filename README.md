@@ -1,5 +1,7 @@
 # 👋 Olá, eu sou Rankell!
 
+<img align="right" src="https://github.com/rankelll/rankelll/raw/main/octocat-1796127436043.png" width="215">
+
 ## 🚀 Sobre mim
 - 🎓 Estudante de Desenvolvimento de Sistemas
 - 💻 Apaixonado por tecnologia e programação
