@@ -1,16 +1,21 @@
-## Hi there 👋
+# 👋 Olá, eu sou Rankell!
 
-<!--
-**rankelll/rankelll** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Sobre mim
+- 🎓 Estudante de Desenvolvimento de Sistemas
+- 💻 Apaixonado por tecnologia e programação
+- 🌱 Atualmente aprendendo desenvolvimento web e novas tecnologias
+- 🎯 Objetivo: evoluir como desenvolvedor e contribuir em projetos interessantes
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+- Linguagens: Java, Python, JavaScript
+- Banco de Dados: MySQL
+- Ferramentas: Git, VS Code, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projetos
+- Em breve mais projetos por aqui!
+
+## 📬 Contato
+- GitHub: [github.com/rankelll](https://github.com/rankelll)
+
+---
+✨ Este README foi pensado para **recrutadores e colegas desenvolvedores**, destacando minhas habilidades e o que estou aprendendo.
